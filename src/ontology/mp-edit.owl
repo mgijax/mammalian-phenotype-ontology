@@ -15539,6 +15539,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031791>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031792>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031793>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031794>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031795>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000003>))
@@ -128628,7 +128629,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/MP_0011983> <http://purl.obolibrary.o
 
 # Class: <http://purl.obolibrary.org/obo/MP_0011984> (decreased enteroendocrine cell number)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:23451116") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0011984> "reduction in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:23451116") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0011984> "reduction in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0011984> <https://orcid.org/0000-0003-3691-0324>)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#created_by> <http://purl.obolibrary.org/obo/MP_0011984> "csmith")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#creation_date> <http://purl.obolibrary.org/obo/MP_0011984> "2013-05-06T15:20:26Z")
@@ -188615,7 +188616,8 @@ SubClassOf(<http://purl.obolibrary.org/obo/MP_0030789> <http://purl.obolibrary.o
 
 # Class: <http://purl.obolibrary.org/obo/MP_0030790> (coxa vara)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "HP:0002812") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0030790> "a hip deformity that includes all forms of decrease of the femoral neck shaft angle (the angle between the neck and the shaft of the femur) to less than 120 degrees; it may be congenital often syndromic, acquired, or developmental")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0002-6490-7723>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "HP:0002812") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:9015315") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0030790> "a hip deformity in which the angle between the femoral neck and the shaft of the femur is reduced compared to controls")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0030790> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4365>)
 AnnotationAssertion(<http://purl.org/dc/elements/1.1/creator> <http://purl.obolibrary.org/obo/MP_0030790> <https://orcid.org/0000-0002-6490-7723>)
 AnnotationAssertion(<http://purl.org/dc/elements/1.1/date> <http://purl.obolibrary.org/obo/MP_0030790> "2018-09-20T10:15:10Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0030790> "MPheno.ontology")
@@ -202396,6 +202398,19 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0031794> "incr
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0031794> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_1001517>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0031794> <http://purl.obolibrary.org/obo/MP_0031780>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0031794> <http://purl.obolibrary.org/obo/MP_0031792>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0031795> (coxa valga)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0002-6490-7723>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "HP:0002673") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:34230488") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0031795> "a hip deformity in which the angle between the femoral neck and the shaft of the femur is increased compared to controls")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0031795> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4365>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0031795> <https://orcid.org/0000-0002-4154-7358>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0031795> <https://orcid.org/0000-0002-6490-7723>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0031795> "2026-12-07T16:50:47Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0031795> "MPheno.ontology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0031795> "MP:0031795")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0031795> "coxa valga")
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0031795> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0002327> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0007119>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002503> <http://purl.obolibrary.org/obo/UBERON_0006862>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0031795> <http://purl.obolibrary.org/obo/MP_0030789>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_3000001> (abnormal gastrula morphology)
 
