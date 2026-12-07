@@ -15523,6 +15523,8 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031775>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031776>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031777>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031778>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031779>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0031780>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_3000003>))
@@ -22743,7 +22745,7 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespac
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0000762> "MP:0000762")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0000762> "abnormal tongue morphology")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0000762> <http://purl.obolibrary.org/obo/MP_0000452>)
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0000762> <http://purl.obolibrary.org/obo/MP_0000462>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0000762> <http://purl.obolibrary.org/obo/MP_0000477>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0000763> (abnormal filiform papillae morphology)
 
@@ -55564,7 +55566,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/MP_0004140> <http://purl.obolibrary.o
 
 # Class: <http://purl.obolibrary.org/obo/MP_0004141> (abnormal enteroendocrine cell morphology)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-3691-0324>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0009-0005-7755-8314>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0004141> "any structural anomaly of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-3691-0324>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0009-0005-7755-8314>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0004141> "any structural anomaly of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> <http://purl.obolibrary.org/obo/MP_0004141> "abnormal intestinal L cell morphology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> <http://purl.obolibrary.org/obo/MP_0004141> "abnormal intestinal S cell morphology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> <http://purl.obolibrary.org/obo/MP_0004141> "abnormal intestinal secretin cell morphology")
@@ -128611,7 +128613,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/MP_0011983> <http://purl.obolibrary.o
 
 # Class: <http://purl.obolibrary.org/obo/MP_0011984> (decreased enteroendocrine cell number)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:23451116") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0011984> "reduction in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:23451116") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0011984> "reduction in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0011984> <https://orcid.org/0000-0003-3691-0324>)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#created_by> <http://purl.obolibrary.org/obo/MP_0011984> "csmith")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#creation_date> <http://purl.obolibrary.org/obo/MP_0011984> "2013-05-06T15:20:26Z")
@@ -128619,7 +128621,7 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespac
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0011984> "MP:0011984")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0011984> "decreased enteroendocrine cell number")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0011984> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001997> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000164>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0011984> <http://purl.obolibrary.org/obo/MP_0004141>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0011984> <http://purl.obolibrary.org/obo/MP_0031779>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0011985> (abnormal macrophage proliferation)
 
@@ -202143,6 +202145,31 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespac
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0031778> "MP:0031778")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0031778> "increased tibia compact bone area")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0031778> <http://purl.obolibrary.org/obo/MP_0010967>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0031779> (abnormal enteroendocrine cell number)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0002-6490-7723>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0031779> "any anomaly in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0031779> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4367>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0031779> <https://orcid.org/0000-0002-6490-7723>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0031779> "2026-12-07T10:01:49Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0031779> "MPheno.ontology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0031779> "MP:0031779")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0031779> "abnormal enteroendocrine cell number")
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0031779> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000164>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0031779> <http://purl.obolibrary.org/obo/MP_0004141>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0031780> (increased enteroendocrine cell number)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "CL:0000164") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:30834544") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0031780> "increase in the number of the various hormone- or neurotransmitter-secreting epithelial cells present throughout the mucosa of the digestive tract")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0031780> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4367>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0031780> <https://orcid.org/0000-0002-6490-7723>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0031780> <https://orcid.org/0000-0003-0431-8641>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0031780> "2026-12-07T10:15:02Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0031780> "MPheno.ontology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0031780> "MP:0031780")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0031780> "increased enteroendocrine cell number")
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0031780> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000164>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0031780> <http://purl.obolibrary.org/obo/MP_0031779>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_3000001> (abnormal gastrula morphology)
 
