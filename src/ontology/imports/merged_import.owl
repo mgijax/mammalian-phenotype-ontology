@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/mp/imports/merged_import.owl>
-<http://purl.obolibrary.org/obo/mp/releases/2026-12-01/imports/merged_import.owl>
-Annotation(owl:versionInfo "2026-12-01")
+<http://purl.obolibrary.org/obo/mp/releases/2026-12-15/imports/merged_import.owl>
+Annotation(owl:versionInfo "2026-12-15")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10545>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_11955>))
@@ -1066,7 +1066,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_42111>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_422>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_42485>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43176>))
-Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43254>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43474>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43799>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_45557>))
@@ -22101,7 +22100,6 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17568> ObjectSomeValuesFrom(<ht
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17568> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_76971>))
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17568> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_77746>))
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17568> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_83056>))
-SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17568> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018036> <http://purl.obolibrary.org/obo/CHEBI_43254>))
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_17578> (toluene)
 
@@ -25857,7 +25855,6 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26400> <http://purl.obolibrary.
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_26401> "A class of imidazopyrimidines that consists of purine and its substituted derivatives.")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasAlternativeId> <http://purl.obolibrary.org/obo/CHEBI_26401> "CHEBI:13678")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/CHEBI_26401> "chebi_ontology")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "uniprot_ft") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/CHEBI_26401> "a purine")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/CHEBI_26401> "CHEBI:26401")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/CHEBI_26401> <http://purl.obolibrary.org/obo/chebi/3_STAR>)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_26401> "purines")
@@ -34515,7 +34512,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasAlternativeId> <http://purl.obolibrary.org/obo/CHEBI_39447> "CHEBI:13681")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasAlternativeId> <http://purl.obolibrary.org/obo/CHEBI_39447> "CHEBI:26448")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/CHEBI_39447> "chebi_ontology")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "uniprot_ft") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/CHEBI_39447> "a pyrimidine")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/CHEBI_39447> "CHEBI:39447")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/CHEBI_39447> <http://purl.obolibrary.org/obo/chebi/3_STAR>)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_39447> "pyrimidines")
@@ -34690,17 +34686,6 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/CHEBI_43176> <http://purl.obolibrary.org/obo/chebi/3_STAR>)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_43176> "hydroxy group")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43176> <http://purl.obolibrary.org/obo/CHEBI_33246>)
-
-# Class: <http://purl.obolibrary.org/obo/CHEBI_43254> ((4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one)
-
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/CHEBI_43254> "chebi_ontology")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "pdb-ccd") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/CHEBI_43254> "(4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "pdb-ccd") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/CHEBI_43254> "4-HYDROXY-3,4-DIHYDRO-1H-PYRIMIDIN-2-ONE")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/CHEBI_43254> "CHEBI:43254")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/CHEBI_43254> <http://purl.obolibrary.org/obo/chebi/1_STAR>)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_43254> "(4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one")
-SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43254> <http://purl.obolibrary.org/obo/CHEBI_38337>)
-SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43254> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018036> <http://purl.obolibrary.org/obo/CHEBI_17568>))
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_43474> (hydrogenphosphate)
 
