@@ -12536,6 +12536,10 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015193>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015194>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015195>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015196>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015197>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015198>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015199>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015200>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020002>))
@@ -94023,13 +94027,14 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0009465> "abnormal gallbladder infundibulum morphology")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0009465> <http://purl.obolibrary.org/obo/MP_0005084>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0009466> (abnormal uterine tube infundibulum morphology)
+# Class: <http://purl.obolibrary.org/obo/MP_0009466> (abnormal oviduct infundibulum morphology)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "ISBN:0-683-40008-8") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0009466> "any structural anomaly of the funnel-like expansion of the abdominal extremity of the uterine tube")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0009466> "abnormal infundibulum of uterine tube")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0009466> "abnormal uterine tube infundibulum morpholog")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0009466> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0009466> "MP:0009466")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0009466> "abnormal uterine tube infundibulum morphology")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0009466> "abnormal oviduct infundibulum morphology")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0009466> <http://purl.obolibrary.org/obo/MP_0003574>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0009467> (abnormal magnocellular neurosecretory cell morphology)
@@ -163891,6 +163896,49 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015196> "increased tibia bone section modulus")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015196> <http://purl.obolibrary.org/obo/MP_0015189>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015196> <http://purl.obolibrary.org/obo/MP_0015191>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015197> (abnormal oviduct ampulla morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.informatics.jax.org/greenbook/frames/frame13.shtml>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015197> "any structural anomaly in the widened section of the oviduct between the infundibulum and the isthmus")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015197> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4368>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015197> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015197> "2026-12-15T18:55:21Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015197> "MP:0015197")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015197> "abnormal oviduct ampulla morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015197> <http://purl.obolibrary.org/obo/MP_0003574>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015198> (abnormal oviduct isthmus morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://pubmed.ncbi.nlm.nih.gov/22918811/>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.informatics.jax.org/greenbook/frames/frame13.shtml>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:23760953") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015198> "any structural anomaly of the coiled section of the oviduct between the ampulla and the uterotubal junction")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015198> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4368>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015198> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015198> "2026-12-15T18:55:37Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015198> "MP:0015198")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015198> "abnormal oviduct isthmus morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015198> <http://purl.obolibrary.org/obo/MP_0003574>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015199> (abnormal uterotubal junction morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:32712384") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PMID:38973694") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015199> "any structural anomaly in the segment of the oviduct that connects to the uterus and functions to regulate the passage of gametes, embryos, and/or secretions between the uterus and oviduct")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015199> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4368>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015199> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015199> "2026-12-15T18:56:08Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015199> "abnormal UTJ morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015199> "abnormal tubouterine junction morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015199> "abnormal utero-tubal junction morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015199> "MP:0015199")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015199> "abnormal uterotubal junction morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015199> <http://purl.obolibrary.org/obo/MP_0003574>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015200> (abnormal oviduct fimbriae morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.informatics.jax.org/greenbook/frames/frame13.shtml>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015200> "any structural anomaly in the fringe-like processes that surround the opening and extend into the periovarian space")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015200> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4368>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015200> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015200> "2026-12-15T19:11:51Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015200> "MP:0015200")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015200> "abnormal oviduct fimbriae morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015200> <http://purl.obolibrary.org/obo/MP_0009466>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0020000> (abnormal response to antigen)
 
