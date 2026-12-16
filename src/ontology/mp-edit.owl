@@ -12540,6 +12540,19 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015197>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015198>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015199>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015200>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015201>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015202>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015203>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015204>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015205>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015206>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015207>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015208>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015209>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015210>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015211>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015212>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015213>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020002>))
@@ -60653,7 +60666,7 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0004627> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0004627> "MP:0004627")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0004627> "abnormal trochanter morphology")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0004627> <http://purl.obolibrary.org/obo/MP_0000559>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0004627> <http://purl.obolibrary.org/obo/MP_0015202>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0004628> (Deiters cell degeneration)
 
@@ -146719,7 +146732,7 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0013622> "abnormal femur compact bone thickness")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0013622> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000915> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0016422> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000981>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0013622> <http://purl.obolibrary.org/obo/MP_0000134>)
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0013622> <http://purl.obolibrary.org/obo/MP_0000559>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0013622> <http://purl.obolibrary.org/obo/MP_0015213>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0013623> (increased femur compact bone thickness)
 
@@ -153248,8 +153261,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0014307> "MP:0014307")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0014307> "decreased femor compact bone volume")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0014307> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000596> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0016422> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000981>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0014307> <http://purl.obolibrary.org/obo/MP_0000559>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0014307> <http://purl.obolibrary.org/obo/MP_0010965>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0014307> <http://purl.obolibrary.org/obo/MP_0015213>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0014308> (decreased tibia compact bone volume)
 
@@ -153276,8 +153289,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0014309> "MP:0014309")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0014309> "increased femor compact bone volume")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0014309> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000595> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0016422> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000981>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0014309> <http://purl.obolibrary.org/obo/MP_0000559>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0014309> <http://purl.obolibrary.org/obo/MP_0010964>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0014309> <http://purl.obolibrary.org/obo/MP_0015213>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0014310> (increased tibia compact bone volume)
 
@@ -163602,91 +163615,99 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015169> "decr
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015169> <http://purl.obolibrary.org/obo/MP_0015163>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015169> <http://purl.obolibrary.org/obo/MP_0015164>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015170> (abnormal cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015170> (abnormal compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015170> "any anomaly in the fraction of the cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015170> "any anomaly in the fraction of the compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015170> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015170> "2026-10-29T18:32:07Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015170> "abnormal cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015170> "MP:0015170")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015170> "abnormal cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015170> "abnormal compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015170> <http://purl.obolibrary.org/obo/MP_0003797>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015171> (increased cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015171> (increased compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015171> "increase in the fraction of the cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015171> "increase in the fraction of the compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015171> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015171> "2026-10-29T18:32:25Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015171> "increased cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015171> "MP:0015171")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015171> "increased cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015171> "increased compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015171> <http://purl.obolibrary.org/obo/MP_0015170>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015172> (decreased cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015172> (decreased compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015172> "decrease in the fraction of the cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015172> "decrease in the fraction of the compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015172> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015172> "2026-10-29T18:32:35Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015172> "reduced cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015172> "MP:0015172")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015172> "decreased cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015172> "decreased compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015172> <http://purl.obolibrary.org/obo/MP_0015170>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015173> (abnormal femur cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015173> (abnormal femur compact bone porosity)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015173> "any anomaly in the fraction of the femoral cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015173> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015173> "2026-10-29T18:42:58Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015173> "abnormal femur cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015173> "MP:0015173")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015173> "abnormal femur cortical bone porosity")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0015173> <http://purl.obolibrary.org/obo/MP_0000559>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015173> "abnormal femur compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015173> <http://purl.obolibrary.org/obo/MP_0015170>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015173> <http://purl.obolibrary.org/obo/MP_0015213>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015174> (increased femur cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015174> (increased femur compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015174> "increase in the fraction of the femoral cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015174> "increase in the fraction of the femoral compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015174> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015174> "2026-10-29T18:43:06Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015174> "increased femur cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015174> "MP:0015174")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015174> "increased femur cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015174> "increased femur compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015174> <http://purl.obolibrary.org/obo/MP_0015171>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015174> <http://purl.obolibrary.org/obo/MP_0015173>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015175> (decreased femur cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015175> (decreased femur compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015175> "decrease in the fraction of the femoral cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015175> "decrease in the fraction of the femoral compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015175> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015175> "2026-10-29T18:43:16Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015175> "decreased femur cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015175> "MP:0015175")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015175> "decreased femur cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015175> "decreased femur compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015175> <http://purl.obolibrary.org/obo/MP_0015172>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015175> <http://purl.obolibrary.org/obo/MP_0015173>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015176> (abnormal tibia cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015176> (abnormal tibia compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015176> "any anomaly in the fraction of the tibial cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015176> "any anomaly in the fraction of the tibial compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015176> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015176> "2026-10-29T18:43:39Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015176> "abnormal tibia cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015176> "MP:0015176")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015176> "abnormal tibia cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015176> "abnormal tibia compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015176> <http://purl.obolibrary.org/obo/MP_0000558>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015176> <http://purl.obolibrary.org/obo/MP_0015170>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015177> (decreased tibia cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015177> (decreased tibia compact bone porosity)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015177> "decrease in the fraction of the tibial cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015177> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015177> "2026-10-29T18:43:48Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015177> "reduced tibia cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015177> "MP:0015177")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015177> "decreased tibia cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015177> "decreased tibia compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015177> <http://purl.obolibrary.org/obo/MP_0015172>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015177> <http://purl.obolibrary.org/obo/MP_0015176>)
 
-# Class: <http://purl.obolibrary.org/obo/MP_0015178> (increased tibia cortical bone porosity)
+# Class: <http://purl.obolibrary.org/obo/MP_0015178> (increased tibia compact bone porosity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015178> "increase in the fraction of the tibial cortical bone occupied by pores, pore size, pore size variability, and/or pore density")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://orcid.org/0000-0003-0098-4399>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015178> "increase in the fraction of the tibial compact bone occupied by pores, pore size, pore size variability, and/or pore density")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015178> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015178> "2026-10-29T18:43:58Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015178> "increased tibia cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015178> "MP:0015178")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015178> "increased tibia cortical bone porosity")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015178> "increased tibia compact bone porosity")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015178> <http://purl.obolibrary.org/obo/MP_0015171>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015178> <http://purl.obolibrary.org/obo/MP_0015176>)
 
@@ -163939,6 +163960,131 @@ AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015200> "MP:0015200")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015200> "abnormal oviduct fimbriae morphology")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015200> <http://purl.obolibrary.org/obo/MP_0009466>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015201> (abnormal proximal femur morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://my.clevelandclinic.org/health/body/22503-femur>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/femur/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015201> "any structural anomaly of the end of the femur that articulates with acetabulum in the pelvic bone forming the hip joint")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015201> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015201> "2026-12-16T19:55:32Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015201> "MP:0015201")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015201> "abnormal proximal femur morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015201> <http://purl.obolibrary.org/obo/MP_0000559>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015202> (abnormal proximal femur epiphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0004412>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015202> "any structural anomaly of the epiphysis at the proximal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015202> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015202> "2026-12-16T19:55:49Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015202> "MP:0015202")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015202> "abnormal proximal femur epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015202> <http://purl.obolibrary.org/obo/MP_0015201>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015202> <http://purl.obolibrary.org/obo/MP_0015210>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015203> (abnormal proximal femur metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0006863>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015203> "any structural anomaly of the metaphysis at the proximal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015203> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015203> "2026-12-16T19:56:03Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015203> "MP:0015203")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015203> "abnormal proximal femur metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015203> <http://purl.obolibrary.org/obo/MP_0015201>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015203> <http://purl.obolibrary.org/obo/MP_0015212>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015204> (abnormal distal femur morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://my.clevelandclinic.org/health/body/22503-femur>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/femur/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015204> "any structural anomaly of the end of the femur that articulates with the tibia and fibula forming the knee joint")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015204> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015204> "2026-12-16T19:56:21Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015204> "MP:0015204")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015204> "abnormal distal femur morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015204> <http://purl.obolibrary.org/obo/MP_0000559>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015205> (abnormal distal femur epiphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0004406>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015205> "any structural anomaly of the of the epiphysis at the distal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015205> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015205> "2026-12-16T19:56:38Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015205> "MP:0015205")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015205> "abnormal distal femur epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015205> <http://purl.obolibrary.org/obo/MP_0015204>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015205> <http://purl.obolibrary.org/obo/MP_0015210>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015206> (abnormal femur condyle morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0009979>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015206> "any structural anomaly of one or more of the articular prominences of the distal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015206> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015206> "2026-12-16T19:56:57Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015206> "MP:0015206")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015206> "abnormal femur condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015206> <http://purl.obolibrary.org/obo/MP_0015205>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015207> (abnormal femur medial condyle morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "UBERON:0009984") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015207> "any structural anomaly of the larger inner projection of the two projections at the distal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015207> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015207> "2026-12-16T19:57:12Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015207> "MP:0015207")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015207> "abnormal femur medial condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015207> <http://purl.obolibrary.org/obo/MP_0015206>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015208> (abnormal femur lateral condyle morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/femur/>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "UBERON:0009985") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015208> "any structural anomaly of the more prominent and broader of the two projections at the distal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015208> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015208> "2026-12-16T19:57:24Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015208> "MP:0015208")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015208> "abnormal femur lateral condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015208> <http://purl.obolibrary.org/obo/MP_0015206>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015209> (abnormal distal femur metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0006864>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015209> "any structural anomaly of the metaphysis at the distal end of the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015209> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015209> "2026-12-16T19:57:42Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015209> "MP:0015209")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015209> "abnormal distal femur metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015209> <http://purl.obolibrary.org/obo/MP_0015204>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015209> <http://purl.obolibrary.org/obo/MP_0015212>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015210> (abnormal femur epiphysis morphology)
+
+AnnotationAssertion(Annotation(rdfs:comment <http://purl.obolibrary.org/obo/UBERON_0001437>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015210> "any structural anomaly of the head of the femur that articulates with neighboring skeletal elements and is separated from the shaft by the epiphyseal plate until bone growth stops")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015210> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015210> "2026-12-16T19:57:56Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015210> "MP:0015210")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015210> "abnormal femur epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015210> <http://purl.obolibrary.org/obo/MP_0000559>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015211> (abnormal femur diaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0004769>) Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://my.clevelandclinic.org/health/body/22503-femur>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015211> "any structural anomaly of the subdivision of the femur which forms the part of the bone between the two epiphyses, excluding the metaphyses")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015211> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015211> "2026-12-16T19:58:11Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015211> "abnormal femur body morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015211> "abnormal femur shaft morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015211> "MP:0015211")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015211> "abnormal femur diaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015211> <http://purl.obolibrary.org/obo/MP_0000559>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015212> (abnormal femur metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0001438>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015212> "any structural anomaly of the subdivision of the femur between the epiphysis and diaphysis")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015212> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015212> "2026-12-16T19:58:27Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015212> "MP:0015212")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015212> "abnormal femur metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015212> <http://purl.obolibrary.org/obo/MP_0000559>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015213> (abnormal femur compact bone morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0001439>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015213> "any structural anomaly of the outer layers of solid, hard bone that covers spongy bone in the femur")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015213> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015213> "2026-12-16T20:40:44Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015213> "abnormal femur cortical bone morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015213> "MP:0015213")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015213> "abnormal femur compact bone morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015213> <http://purl.obolibrary.org/obo/MP_0000559>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015213> <http://purl.obolibrary.org/obo/MP_0003797>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0020000> (abnormal response to antigen)
 
@@ -177342,8 +177488,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0021182> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0021182> "MP:0021182")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0021182> "decreased femur compact bone area")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0021182> <http://purl.obolibrary.org/obo/MP_0000559>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0021182> <http://purl.obolibrary.org/obo/MP_0010968>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0021182> <http://purl.obolibrary.org/obo/MP_0015213>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0021182> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0000981>)))
 
 # Class: <http://purl.obolibrary.org/obo/MP_0021183> (increased femur compact bone area)
@@ -177361,8 +177507,8 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0021183> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0021183> "MP:0021183")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0021183> "increased femur compact bone area")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0021183> <http://purl.obolibrary.org/obo/MP_0000559>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0021183> <http://purl.obolibrary.org/obo/MP_0010967>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0021183> <http://purl.obolibrary.org/obo/MP_0015213>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0021183> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0000981>)))
 
 # Class: <http://purl.obolibrary.org/obo/MP_0021184> (decreased bone mineral density of humerus)
@@ -188647,7 +188793,7 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0030788> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0030788> "MP:0030788")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0030788> "abnormal femur head morphology")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0030788> <http://purl.obolibrary.org/obo/MP_0000559>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0030788> <http://purl.obolibrary.org/obo/MP_0015202>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0030789> (abnormal femur neck morphology)
 
@@ -188660,7 +188806,7 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/MP_0030789> "MPheno.ontology")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0030789> "MP:0030789")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0030789> "abnormal femur neck morphology")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0030789> <http://purl.obolibrary.org/obo/MP_0000559>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0030789> <http://purl.obolibrary.org/obo/MP_0015203>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0030790> (coxa vara)
 
