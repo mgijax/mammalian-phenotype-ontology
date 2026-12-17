@@ -1803,3 +1803,20 @@ http://purl.obolibrary.org/obo/MP_0014808	abnormal pleuroperitoneal fold morphol
 http://purl.obolibrary.org/obo/MP_0015197	abnormal oviduct ampulla morphology	http://purl.obolibrary.org/obo/UBERON_0012648	ampulla of fallopian tube
 http://purl.obolibrary.org/obo/MP_0015198	abnormal oviduct isthmus morphology	http://purl.obolibrary.org/obo/UBERON_0016632	isthmus of fallopian tube
 http://purl.obolibrary.org/obo/MP_0015200	abnormal oviduct fimbriae morphology	http://purl.obolibrary.org/obo/UBERON_8410010	fimbria of fallopian tube
+http://purl.obolibrary.org/obo/MP_0015221	abnormal proximal tibia epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0008772	proximal epiphysis of tibia
+http://purl.obolibrary.org/obo/MP_0015225	abnormal tibia condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009989	condyle of tibia
+http://purl.obolibrary.org/obo/MP_0015227	abnormal tibia lateral condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009991	lateral condyle of tibia
+http://purl.obolibrary.org/obo/MP_0015226	abnormal tibia medial condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009990	medial condyle of tibia
+http://purl.obolibrary.org/obo/MP_0015221	abnormal distal tibia epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0004405	distal epiphysis of tibia
+http://purl.obolibrary.org/obo/MP_0015229	abnormal tibia epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0004383	epiphysis of tibia
+http://purl.obolibrary.org/obo/MP_0015231	abnormal tibia metaphysis morphology	http://purl.obolibrary.org/obo/UBERON_0013750	metaphysis of tibia
+http://purl.obolibrary.org/obo/MP_0015211	abnormal femur diaphysis morphology	http://purl.obolibrary.org/obo/UBERON_0006862	diaphysis of femur
+http://purl.obolibrary.org/obo/MP_0015210	abnormal femur epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0004384	epiphysis of femur
+http://purl.obolibrary.org/obo/MP_0015205	abnormal distal femur epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0004406	distal epiphysis of femur
+http://purl.obolibrary.org/obo/MP_0015202	abnormal proximal femur epiphysis morphology	http://purl.obolibrary.org/obo/UBERON_0004412	proximal epiphysis of femur
+http://purl.obolibrary.org/obo/MP_0015206	abnormal femur condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009980	condyle of femur
+http://purl.obolibrary.org/obo/MP_0015208	abnormal femur lateral condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009985	lateral condyle of femur
+http://purl.obolibrary.org/obo/MP_0015207	abnormal femur medial condyle morphology	http://purl.obolibrary.org/obo/UBERON_0009984	medial condyle of femur
+http://purl.obolibrary.org/obo/MP_0015212	abnormal femur metaphysis morphology	http://purl.obolibrary.org/obo/UBERON_0006865	metaphysis of femur
+http://purl.obolibrary.org/obo/MP_0015209	abnormal distal femur metaphysis morphology	http://purl.obolibrary.org/obo/UBERON_0006864	distal metaphysis of femur
+http://purl.obolibrary.org/obo/MP_0015203	abnormal proximal femur metaphysis morphology	http://purl.obolibrary.org/obo/UBERON_0006863	proximal metaphysis of femur
