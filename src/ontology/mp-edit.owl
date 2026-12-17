@@ -12559,6 +12559,19 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015216>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015217>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015218>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015219>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015220>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015221>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015222>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015223>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015224>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015225>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015226>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015227>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015228>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015229>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015230>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015231>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015232>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020002>))
@@ -153282,8 +153295,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0014308> "MP:0014308")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0014308> "decreased tibia compact bone volume")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0014308> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000596> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0016422> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000979>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0014308> <http://purl.obolibrary.org/obo/MP_0000558>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0014308> <http://purl.obolibrary.org/obo/MP_0010965>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0014308> <http://purl.obolibrary.org/obo/MP_0015232>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0014309> (increased femor compact bone volume)
 
@@ -153310,8 +153323,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0014310> "MP:0014310")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0014310> "increased tibia compact bone volume")
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0014310> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000595> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0016422> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000979>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0014310> <http://purl.obolibrary.org/obo/MP_0000558>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0014310> <http://purl.obolibrary.org/obo/MP_0010964>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0014310> <http://purl.obolibrary.org/obo/MP_0015232>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0014311> (increased primordial germ cell proliferation)
 
@@ -163693,8 +163706,8 @@ AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015176> "abnormal tibia cortical bone porosity")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015176> "MP:0015176")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015176> "abnormal tibia compact bone porosity")
-SubClassOf(<http://purl.obolibrary.org/obo/MP_0015176> <http://purl.obolibrary.org/obo/MP_0000558>)
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015176> <http://purl.obolibrary.org/obo/MP_0015170>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015176> <http://purl.obolibrary.org/obo/MP_0015232>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0015177> (decreased tibia compact bone porosity)
 
@@ -164055,7 +164068,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/MP_0015209> <http://purl.obolibrary.o
 
 # Class: <http://purl.obolibrary.org/obo/MP_0015210> (abnormal femur epiphysis morphology)
 
-AnnotationAssertion(Annotation(rdfs:comment <http://purl.obolibrary.org/obo/UBERON_0001437>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015210> "any structural anomaly of the head of the femur that articulates with neighboring skeletal elements and is separated from the shaft by the epiphyseal plate until bone growth stops")
+AnnotationAssertion(Annotation(rdfs:comment <http://purl.obolibrary.org/obo/UBERON_0001437>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015210> "any structural anomaly of the ends of the femur that articulate with neighboring skeletal elements and is separated from the shaft by the epiphyseal plate until bone growth stops")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015210> <https://orcid.org/0000-0003-4606-0597>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015210> "2026-12-16T19:57:56Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015210> "MP:0015210")
@@ -164168,6 +164181,143 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015219> "MP:0015219")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015219> "abnormal distal tibia epiphyseal plate morphology")
 SubClassOf(<http://purl.obolibrary.org/obo/MP_0015219> <http://purl.obolibrary.org/obo/MP_0015215>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015220> (abnormal proximal tibia morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015220> "any structural anomaly of the end of the tibia that articulates with the femur forming part of the knee joint")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015220> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015220> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015220> "2026-12-17T19:54:18Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015220> "MP:0015220")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015220> "abnormal proximal tibia morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015220> <http://purl.obolibrary.org/obo/MP_0000558>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015221> (abnormal proximal tibia epiphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015221> "any structural anomaly of the epiphysis at the proximal end of the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015221> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015221> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015221> "2026-12-17T19:54:30Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015221> "MP:0015221")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015221> "abnormal proximal tibia epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015221> <http://purl.obolibrary.org/obo/MP_0015220>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015221> <http://purl.obolibrary.org/obo/MP_0015229>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015222> (abnormal proximal tibia metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015222> "any structural anomaly of the metaphysis at the proximal end of the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015222> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015222> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015222> "2026-12-17T19:54:45Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015222> "MP:0015222")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015222> "abnormal proximal tibia metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015222> <http://purl.obolibrary.org/obo/MP_0015220>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015222> <http://purl.obolibrary.org/obo/MP_0015231>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015223> (abnormal distal tibia morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015223> "any structural anomaly of the end of the tibia that articulates with the tarsal bones to form part of the ankle joint")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015223> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015223> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015223> "2026-12-17T19:55:00Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015223> "MP:0015223")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015223> "abnormal distal tibia morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015223> <http://purl.obolibrary.org/obo/MP_0000558>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015224> (abnormal distal tibia epiphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015224> "any structural anomaly of the epiphysis at the distal end of the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015224> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015224> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015224> "2026-12-17T19:55:14Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015224> "MP:0015224")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015224> "abnormal distal tibia epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015224> <http://purl.obolibrary.org/obo/MP_0015223>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015224> <http://purl.obolibrary.org/obo/MP_0015229>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015225> (abnormal tibia condyle morphology)
+
+AnnotationAssertion(Annotation(rdfs:comment <http://purl.obolibrary.org/obo/UBERON_0009979>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015225> "any structural anomaly of one or more of the articular prominences of the proximal end of the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015225> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015225> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015225> "2026-12-17T19:56:42Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015225> "MP:0015225")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015225> "abnormal tibia condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015225> <http://purl.obolibrary.org/obo/MP_0015221>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015226> (abnormal tibia medial condyle morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "UBERON:0009990") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015226> "any structural anomaly of the medial portion of the upper extremity of tibia that is the site of insertion for the Semimembranosus muscle")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015226> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015226> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015226> "2026-12-17T19:56:54Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015226> "MP:0015226")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015226> "abnormal tibia medial condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015226> <http://purl.obolibrary.org/obo/MP_0015225>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015227> (abnormal tibia lateral condyle morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0009991>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015227> "any structural anomaly of the condyle on the lateral portion of the upper extremity of tibia that serves as the insertion for the Biceps femoris muscle")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015227> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015227> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015227> "2026-12-17T19:57:07Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015227> "MP:0015227")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015227> "abnormal tibia lateral condyle morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015227> <http://purl.obolibrary.org/obo/MP_0015225>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015228> (abnormal distal tibia metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://teachmeanatomy.info/lower-limb/bones/tibia/>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015228> "any structural anomaly of the of the metaphysis at the distal end of the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015228> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015228> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015228> "2026-12-17T19:57:34Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015228> "MP:0015228")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015228> "abnormal distal tibia metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015228> <http://purl.obolibrary.org/obo/MP_0015223>)
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015228> <http://purl.obolibrary.org/obo/MP_0015231>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015229> (abnormal tibia epiphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0001437>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015229> "any structural anomaly of the ends of the tibia that articulate with neighboring skeletal elements and is separated from the shaft by the epiphyseal plate until bone growth stops")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015229> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015229> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015229> "2026-12-17T19:57:47Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015229> "MP:0015229")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015229> "abnormal tibia epiphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015229> <http://purl.obolibrary.org/obo/MP_0000558>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015230> (abnormal tibia diaphysis morphology)
+
+AnnotationAssertion(Annotation(rdfs:comment <http://purl.obolibrary.org/obo/UBERON_0004769>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015230> "any structural anomaly of the subdivision of the tibia which forms the part of the bone between the two epiphyses, excluding the metaphyses")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015230> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015230> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015230> "2026-12-17T19:58:00Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015230> "abnormal tibia shaft morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015230> "abnormal tibial body morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015230> "MP:0015230")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015230> "abnormal tibia diaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015230> <http://purl.obolibrary.org/obo/MP_0000558>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015231> (abnormal tibia metaphysis morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0001438>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015231> "any structural anomaly of the subdivision of the tibia between the epiphysis and diaphysis")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015231> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015231> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015231> "2026-12-17T19:58:13Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015231> "MP:0015231")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015231> "abnormal tibia metaphysis morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015231> <http://purl.obolibrary.org/obo/MP_0000558>)
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015232> (abnormal tibia compact bone morphology)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0001439>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/MP_0015232> "any structural anomaly of the outer layers of solid, hard bone that covers spongy bone in the tibia")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000233> <http://purl.obolibrary.org/obo/MP_0015232> <https://github.com/mgijax/mammalian-phenotype-ontology/issues/4374>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/MP_0015232> <https://orcid.org/0000-0003-4606-0597>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/MP_0015232> "2026-12-17T20:24:05Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/MP_0015232> "abnormal tibial cortical bone morphology")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/MP_0015232> "MP:0015232")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MP_0015232> "abnormal tibia compact bone morphology")
+SubClassOf(<http://purl.obolibrary.org/obo/MP_0015232> <http://purl.obolibrary.org/obo/MP_0000558>)
 
 # Class: <http://purl.obolibrary.org/obo/MP_0020000> (abnormal response to antigen)
 
