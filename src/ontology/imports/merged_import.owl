@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/mp/imports/merged_import.owl>
-<http://purl.obolibrary.org/obo/mp/releases/2026-12-15/imports/merged_import.owl>
-Annotation(owl:versionInfo "2026-12-15")
+<http://purl.obolibrary.org/obo/mp/releases/2026-12-17/imports/merged_import.owl>
+Annotation(owl:versionInfo "2026-12-17")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10545>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_11955>))
@@ -14892,6 +14892,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012499>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012503>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012504>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012615>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012648>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012650>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0012651>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013069>))
@@ -15474,6 +15475,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016569>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016570>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016611>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016612>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016632>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016634>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016636>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0016852>))
@@ -16109,6 +16111,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410006>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410007>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410008>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410009>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410010>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410015>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410016>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_8410017>))
@@ -253449,6 +253452,26 @@ SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012615> <http://purl.obolibra
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012615> <http://purl.obolibrary.org/obo/UBERON_0005292>)
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012615> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0002331>))
 
+# Class: <http://purl.obolibrary.org/obo/UBERON_0012648> (ampulla of fallopian tube)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "Wikipedia:Ampulla_of_uterine_tube") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/UBERON_0012648> "The ampulla is the second portion of the uterine tube. It is an intermediate dilated portion, which curves over the ovary. It is the most common site of human fertilization. The word ampulla is from the Latin for flask.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0012648> "BTO:0004285")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0012648> "FMA:18305")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0012648> "SCTID:245497001")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0012648> "Wikipedia:Ampulla_of_uterine_tube")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "FMA:18305") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of oviduct")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of uterine tube")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "FMA:18305") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "uterine tube ampulla")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "Wikipedia:Ampulla_of_uterine_tube") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of fallopian tube")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "Wikipedia:Ampulla_of_uterine_tube") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of the fallopian tube")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "BTO:0004285") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of uterine tube")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/UBERON_0012648> "UBERON:0012648")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/UBERON_0012648> <http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UBERON_0012648> "ampulla of fallopian tube")
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012648> <http://purl.obolibrary.org/obo/UBERON_0000064>)
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012648> <http://purl.obolibrary.org/obo/UBERON_0005156>)
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0012648> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0003889>))
+
 # Class: <http://purl.obolibrary.org/obo/UBERON_0012650> (gastroduodenal junction)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "OBOL:automatic") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/UBERON_0012650> "An anatomical junction that connects a stomach and connects a duodenum.")
@@ -261218,6 +261241,18 @@ SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0016612> <http://purl.obolibra
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0016612> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0006208>))
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0016612> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002202> <http://purl.obolibrary.org/obo/UBERON_0003066>))
 
+# Class: <http://purl.obolibrary.org/obo/UBERON_0016632> (isthmus of fallopian tube)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_0016632> "FMA:18306")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "FMA:18306") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0016632> "isthmus of oviduct")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "FMA:18306") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0016632> "isthmus of uterine tube")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "FMA:18306") <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/UBERON_0016632> "uterine tube isthmus")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/UBERON_0016632> "UBERON:0016632")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/UBERON_0016632> <http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UBERON_0016632> "isthmus of fallopian tube")
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0016632> <http://purl.obolibrary.org/obo/UBERON_0013515>)
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_0016632> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0003889>))
+
 # Class: <http://purl.obolibrary.org/obo/UBERON_0016634> (premotor cortex)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "Wikipedia:Premotor_cortex") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/UBERON_0016634> "The premotor cortex is an area of motor cortex lying within the frontal lobe of the brain. It extends 3 mm anterior to the primary motor cortex, near the Sylvian fissure, before narrowing to approximately 1 mm near the medial longitudinal fissure, which serves as the posterior border for the prefrontal cortex. The premotor cortex is largely equivalent to Brodmann area 6. Activity within this region is critical to the sensory guidance of movement and control of proximal and trunk muscles of the body.")
@@ -268804,6 +268839,20 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UBERON_8410009> "
 EquivalentClasses(<http://purl.obolibrary.org/obo/UBERON_8410009> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/UBERON_0001980> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_8410050>)))
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8410009> <http://purl.obolibrary.org/obo/UBERON_0001980>)
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8410009> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_8410050>))
+
+# Class: <http://purl.obolibrary.org/obo/UBERON_8410010> (fimbria of fallopian tube)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "WikipediaVersioned:Fallopian_tube&oldid=998395727") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/UBERON_8410010> "A fringe of tissue around the ostium of the fallopian tube, in the direction of the ovary.")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/UBERON_8410010> <https://orcid.org/0000-0002-2825-0621>)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_8410010> "FMA:18308")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/UBERON_8410010> "http://orcid.org/0000-0001-7505-5418")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/UBERON_8410010> "fimbria of uterine tube")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/UBERON_8410010> "UBERON:8410010")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/UBERON_8410010> <http://purl.obolibrary.org/obo/uberon/core#added_for_HCA>)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/UBERON_8410010> <http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UBERON_8410010> "fimbria of fallopian tube")
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8410010> <http://purl.obolibrary.org/obo/UBERON_0013515>)
+SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8410010> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0003889>))
 
 # Class: <http://purl.obolibrary.org/obo/UBERON_8410015> (arteriole of colon)
 

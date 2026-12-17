@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/mp/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/mp/releases/2026-12-15/patterns/definitions.owl>
-Annotation(owl:versionInfo "2026-12-15")
+<http://purl.obolibrary.org/obo/mp/releases/2026-12-17/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-17")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0000137>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0000138>))
@@ -2801,6 +2801,22 @@ Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015074>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015197>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015198>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015200>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015202>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015203>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015205>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015206>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015207>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015208>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015209>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015210>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015211>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015212>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015221>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015225>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015226>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015227>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015229>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MP_0015231>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020012>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020013>))
 Declaration(Class(<http://purl.obolibrary.org/obo/MP_0020014>))
@@ -4482,6 +4498,11 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004367>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004368>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004370>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004374>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004383>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004384>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004405>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004406>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004412>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004449>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004535>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0004544>))
@@ -4791,6 +4812,10 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006812>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006820>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006849>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006861>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006862>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006863>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006864>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006865>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006919>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006920>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0006922>))
@@ -4840,6 +4865,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008571>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008593>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008594>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008712>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008772>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008776>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008777>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0008778>))
@@ -4925,6 +4951,12 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009919>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009952>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009972>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009973>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009980>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009984>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009985>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009989>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009990>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0009991>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0010002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0010005>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0010006>))
@@ -5071,6 +5103,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013483>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013531>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013685>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013745>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013750>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013761>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0013767>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0014371>))
@@ -15655,6 +15688,71 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015198> ObjectSomeValuesFr
 # Class: <http://purl.obolibrary.org/obo/MP_0015200> (<http://purl.obolibrary.org/obo/MP_0015200>)
 
 EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015200> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_8410010>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015202> (<http://purl.obolibrary.org/obo/MP_0015202>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015202> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0004412>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015203> (<http://purl.obolibrary.org/obo/MP_0015203>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015203> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0006863>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015205> (<http://purl.obolibrary.org/obo/MP_0015205>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015205> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0004406>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015206> (<http://purl.obolibrary.org/obo/MP_0015206>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015206> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009980>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015207> (<http://purl.obolibrary.org/obo/MP_0015207>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015207> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009984>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015208> (<http://purl.obolibrary.org/obo/MP_0015208>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015208> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009985>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015209> (<http://purl.obolibrary.org/obo/MP_0015209>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015209> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0006864>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015210> (<http://purl.obolibrary.org/obo/MP_0015210>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015210> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0004384>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015211> (<http://purl.obolibrary.org/obo/MP_0015211>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015211> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0006862>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015212> (<http://purl.obolibrary.org/obo/MP_0015212>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015212> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0006865>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015221> (<http://purl.obolibrary.org/obo/MP_0015221>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015221> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0004405>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015221> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0008772>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015225> (<http://purl.obolibrary.org/obo/MP_0015225>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015225> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009989>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015226> (<http://purl.obolibrary.org/obo/MP_0015226>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015226> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009990>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015227> (<http://purl.obolibrary.org/obo/MP_0015227>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015227> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0009991>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015229> (<http://purl.obolibrary.org/obo/MP_0015229>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015229> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0004383>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
+
+# Class: <http://purl.obolibrary.org/obo/MP_0015231> (<http://purl.obolibrary.org/obo/MP_0015231>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/MP_0015231> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0013750>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002573> <http://purl.obolibrary.org/obo/PATO_0000460>))))
 
 # Class: <http://purl.obolibrary.org/obo/MP_0020012> (<http://purl.obolibrary.org/obo/MP_0020012>)
 
